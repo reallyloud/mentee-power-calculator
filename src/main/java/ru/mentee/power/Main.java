@@ -5,7 +5,7 @@ package ru.mentee.power;
  */
 public class Main {
     public static void main(String[] args) {
-        System.out.println("🧮 Добро пожаловать в Калькулятор Java! 🧮");
+        System.out.println("? Добро пожаловать в Калькулятор Java! ?");
         Calculator calculator = new Calculator();
 
         System.out.println("Сложение: 5 + 3 = " + calculator.add(5, 3));
@@ -14,14 +14,14 @@ public class Main {
 
         try {
             System.out.println("Деление: 20 / 4 = " + calculator.divide(20, 4));
-            System.out.println("Деление: 10 / 3 = " + calculator.divide(10, 3));
+            System.out.println("Деление: 10 / 3 = " + calculator.divide(10, 0));
             // Раскомментируйте следующую строку для проверки обработки исключения
-            // System.out.println("Деление на ноль: " + calculator.divide(5, 0));
+            System.out.println("Деление на ноль: " + calculator.divide(5, 0));
         } catch (ArithmeticException e) {
             System.out.println("Ошибка: " + e.getMessage());
         }
 
-        System.out.println("\n🎮 Попробуйте мини-игру с калькулятором!");
+        System.out.println("\n? Попробуйте мини-игру с калькулятором!");
         playGame();
     }
 
@@ -66,7 +66,7 @@ public class Main {
         int userAnswer = scanner.nextInt();
 
         if (userAnswer == result) {
-            System.out.println("Правильно! Вы великолепны! 🎉");
+            System.out.println("Правильно! Вы великолепны! ?");
         } else {
             System.out.println("Не совсем! Правильный ответ: " + result);
         }
